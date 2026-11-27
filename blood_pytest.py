@@ -1,5 +1,5 @@
 import pytest
-from blood_donation import check_eligibility
+from blood import check_eligibility
 
 def test_eligible_person():
     assert check_eligibility(25, 55) == "Eligible for blood donation"
